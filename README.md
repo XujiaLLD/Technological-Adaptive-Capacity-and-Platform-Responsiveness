@@ -27,7 +27,8 @@ This repository provides the data and code required to reproduce all empirical r
 │ └── 12_appendix_table_D1.do
 │
 ├── data/
-│ └── analysis_data.dta
+│ ├── TAC_clean1.do
+│ └── TAC_clean2.do
 │
 └── output/
 ├── tables/
